@@ -139,7 +139,7 @@
         "@vitest/coverage-v8": "5.1.2",
         "@vitest/ui": "5.1.2",
         "ai": "7.0.184",
-        "applicationinsights": "^3.17.0",
+        "applicationinsights": "^3.17.1",
         "bullmq": "^6.7.10",
         "compression": "^1.8.2",
         "conventional-changelog-atom": "^5.1.0",
