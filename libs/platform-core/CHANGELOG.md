@@ -1,3 +1,7 @@
+## 0.1.65 (2026-11-30)
+
+This was a version bump only for platform-core to align it with other projects, there were no code changes.
+
 ## 0.1.64 (2026-11-30)
 
 This was a version bump only for platform-core to align it with other projects, there were no code changes.
