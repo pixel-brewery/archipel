@@ -88,7 +88,7 @@
         }
     },
     "devDependencies": {
-        "@azure/app-configuration": "1.13.1",
+        "@azure/app-configuration": "1.13.2",
         "@azure/app-configuration-provider": "2.6.0",
         "@azure/identity": "4.14.1",
         "@microsoft/feature-management": "2.3.1",
