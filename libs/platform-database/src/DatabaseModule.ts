@@ -37,9 +37,7 @@ export const DATABASE_MODULE_CONFIG = 'DATABASE_MODULE_CONFIG';
         },
         {
             provide: PrismaService,
-            useFactory: (configService: ConfigService, moduleConfig: IDatabaseModuleConfig) =>
-                new PrismaService(configService, { adapter: moduleConfig.adapter }),
-            inject: [ConfigService, DATABASE_MODULE_CONFIG],
+            useExisting: DatabaseService,
         },
         {
             provide: DatabaseService,
@@ -69,8 +67,7 @@ export class DatabaseModule {
             },
             {
                 provide: PrismaService,
-                useFactory: (configService: ConfigService) => new PrismaService(configService, { adapter: config.adapter }),
-                inject: [ConfigService],
+                useExisting: DatabaseService,
             },
             {
                 provide: DatabaseService,
