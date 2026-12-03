@@ -6,7 +6,7 @@ editUrl: false
 
 # Class: DatabaseModule
 
-Defined in: [libs/platform-database/src/DatabaseModule.ts:53](https://github.com/pixel-brewery/archipel/blob/main/libs/platform-database/src/DatabaseModule.ts#L53)
+Defined in: [libs/platform-database/src/DatabaseModule.ts:51](https://github.com/pixel-brewery/archipel/blob/main/libs/platform-database/src/DatabaseModule.ts#L51)
 
 ## Constructors
 
@@ -28,7 +28,7 @@ new DatabaseModule(): DatabaseModule;
 static forRoot(config?): DynamicModule;
 ```
 
-Defined in: [libs/platform-database/src/DatabaseModule.ts:103](https://github.com/pixel-brewery/archipel/blob/main/libs/platform-database/src/DatabaseModule.ts#L103)
+Defined in: [libs/platform-database/src/DatabaseModule.ts:100](https://github.com/pixel-brewery/archipel/blob/main/libs/platform-database/src/DatabaseModule.ts#L100)
 
 Registers the `DatabaseModule` globally with the provided configuration.
 
@@ -65,7 +65,7 @@ DatabaseModule.forRoot({
 static register(config?): DynamicModule;
 ```
 
-Defined in: [libs/platform-database/src/DatabaseModule.ts:122](https://github.com/pixel-brewery/archipel/blob/main/libs/platform-database/src/DatabaseModule.ts#L122)
+Defined in: [libs/platform-database/src/DatabaseModule.ts:119](https://github.com/pixel-brewery/archipel/blob/main/libs/platform-database/src/DatabaseModule.ts#L119)
 
 Registers the `DatabaseModule` with the provided configuration.
 

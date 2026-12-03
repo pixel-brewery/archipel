@@ -82,6 +82,32 @@ describe('DatabaseModule (DI Integration)', () => {
         expect(service).toBeInstanceOf(DatabaseService);
     });
 
+    it.each([
+        ['forRoot', () => DatabaseModule.forRoot()],
+        ['register', () => DatabaseModule.register()],
+    ])('should share one Prisma client between both services when %s is called', async (_name, createModule) => {
+        // arrange
+        const moduleRef = await Test.createTestingModule({
+            imports: [
+                ConfigModule.forRoot({
+                    strategyFactory: () => new EnvironmentConfigStrategy(),
+                    statics: { DATABASE_URL: 'postgresql://test:test@localhost:5432/test' },
+                }),
+                HealthModule,
+                createModule(),
+            ],
+        })
+            .overrideProvider(ConfigService)
+            .useValue(stubConfigService)
+            .compile();
+
+        // act
+        const prismaService = moduleRef.get(PrismaService);
+
+        // assert
+        expect(prismaService).toBe(moduleRef.get(DatabaseService));
+    });
+
     it('should pass adapter config to PrismaService when forRoot is called with adapter', async () => {
         // arrange
         const mockAdapter = { isMockAdapter: true };
