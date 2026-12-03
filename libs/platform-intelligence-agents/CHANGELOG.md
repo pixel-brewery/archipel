@@ -1,3 +1,13 @@
+## 0.1.67 (2026-12-03)
+
+### 🩹 Fixes
+
+- **database:** ensure shared Prisma client between DatabaseService and forRoot/register methods ([#104](https://github.com/pixel-brewery/archipel/pull/104))
+
+### ❤️ Thank You
+
+- André Wehlert @RueDeRennes
+
 ## 0.1.66 (2026-12-01)
 
 This was a version bump only for platform-intelligence-agents to align it with other projects, there were no code changes.
