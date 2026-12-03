@@ -105,7 +105,7 @@
     "devDependencies": {
         "@nestjs/common": "12.6.3",
         "@nestjs/core": "12.6.3",
-        "@sentry/node": "11.19.0",
+        "@sentry/node": "11.23.0",
         "applicationinsights": "3.17.1",
         "dd-trace": "6.27.0",
         "reflect-metadata": "0.2.2",
