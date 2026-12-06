@@ -1,3 +1,7 @@
+## 0.1.69 (2026-12-06)
+
+This was a version bump only for platform-analytics to align it with other projects, there were no code changes.
+
 ## 0.1.68 (2026-12-03)
 
 This was a version bump only for platform-analytics to align it with other projects, there were no code changes.
