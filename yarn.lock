@@ -42,15 +42,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ai-sdk/openai-compatible@npm:3.0.98":
-  version: 3.0.98
-  resolution: "@ai-sdk/openai-compatible@npm:3.0.98"
+"@ai-sdk/openai-compatible@npm:3.0.99":
+  version: 3.0.99
+  resolution: "@ai-sdk/openai-compatible@npm:3.0.99"
   dependencies:
     "@ai-sdk/provider": "npm:4.0.40"
-    "@ai-sdk/provider-utils": "npm:5.0.87"
+    "@ai-sdk/provider-utils": "npm:5.0.88"
   peerDependencies:
     zod: ^3.25.76 || ^4.1.8
-  checksum: 10c0/42c03ddf256a0078e3b75192eb4a3ad5e023f67a5278ac5cb0a5c637232bcdc7f97ab3f45cd109dd385da6e6016cc5d8ba1f1b19ef5ebffe6e3efec3b25f7ead
+  checksum: 10c0/b599b18114b4e52bac0c7c9c1bbf793cd71f71f04f55571899e520e5772efd0c7b03bf3ac09eb17ff29e5e2b339b08e512c97c616f489d3babab2ef19a77d580
   languageName: node
   linkType: hard
 
@@ -77,6 +77,20 @@ __metadata:
   peerDependencies:
     zod: ^3.25.76 || ^4.1.8
   checksum: 10c0/fad553bfa41ae33a28af5d985619c1ce6d593adc04856e87a0915706c2c15d5114d7ee50f702a940d817f3706bdfc8d03feaecbada1bbe782c2550603b7f7a0e
+  languageName: node
+  linkType: hard
+
+"@ai-sdk/provider-utils@npm:5.0.88":
+  version: 5.0.88
+  resolution: "@ai-sdk/provider-utils@npm:5.0.88"
+  dependencies:
+    "@ai-sdk/provider": "npm:4.0.40"
+    "@standard-schema/spec": "npm:^1.1.0"
+    "@workflow/serde": "npm:4.1.0"
+    eventsource-parser: "npm:^3.1.1"
+  peerDependencies:
+    zod: ^3.25.76 || ^4.1.8
+  checksum: 10c0/2cc8e10dfb770ee6b6349cfefe00e28541f0b04aa6b6c52e809e75bd9358cf115cd9c5ab599b5605e57e92a005ed80c44a8e5a83522c6959e67ec2672a2cc2cf
   languageName: node
   linkType: hard
 
@@ -7985,7 +7999,7 @@ __metadata:
     "@ai-sdk/gateway": "npm:4.0.161"
     "@ai-sdk/google": "npm:4.0.130"
     "@ai-sdk/openai": "npm:4.0.128"
-    "@ai-sdk/openai-compatible": "npm:3.0.98"
+    "@ai-sdk/openai-compatible": "npm:3.0.99"
     "@ai-sdk/provider": "npm:4.0.40"
     "@ai-sdk/xai": "npm:5.0.55"
     "@nestjs/common": "npm:12.6.3"
@@ -12115,7 +12129,7 @@ __metadata:
     "@ai-sdk/gateway": "npm:4.0.161"
     "@ai-sdk/google": "npm:4.0.130"
     "@ai-sdk/openai": "npm:4.0.128"
-    "@ai-sdk/openai-compatible": "npm:3.0.98"
+    "@ai-sdk/openai-compatible": "npm:3.0.99"
     "@ai-sdk/provider": "npm:4.0.40"
     "@ai-sdk/xai": "npm:5.0.55"
     "@aws-sdk/client-s3": "npm:^3.1184.0"
