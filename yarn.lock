@@ -5069,10 +5069,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@microsoft/feature-management@npm:2.3.1":
-  version: 2.3.1
-  resolution: "@microsoft/feature-management@npm:2.3.1"
-  checksum: 10c0/0183513abee20b2f406339fb9814fc1496c655f0691951e23176d79f5b0f84dc0a96f678cbd7b5fec85fae811277b713f4a55b8d1282674da3f92b18c8f48cb4
+"@microsoft/feature-management@npm:2.3.2":
+  version: 2.3.2
+  resolution: "@microsoft/feature-management@npm:2.3.2"
+  checksum: 10c0/2d67df9caae18717e0ec109b01e579bffa9bcbc1785d22d71e7c296406a6451add652be926b7e124b631716f9c72a4db9c1835fd4a8cd0dacbc7f11ca01897af
   languageName: node
   linkType: hard
 
@@ -7919,7 +7919,7 @@ __metadata:
     "@azure/app-configuration": "npm:1.13.2"
     "@azure/app-configuration-provider": "npm:2.6.0"
     "@azure/identity": "npm:4.14.1"
-    "@microsoft/feature-management": "npm:2.3.1"
+    "@microsoft/feature-management": "npm:2.3.2"
     "@nestjs/common": "npm:12.6.3"
     "@nestjs/core": "npm:12.6.3"
     "@pixel-brewery/archipel-platform-configuration": "npm:0.1.69"

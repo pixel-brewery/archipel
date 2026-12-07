@@ -91,7 +91,7 @@
         "@azure/app-configuration": "1.13.2",
         "@azure/app-configuration-provider": "2.6.0",
         "@azure/identity": "4.14.1",
-        "@microsoft/feature-management": "2.3.1",
+        "@microsoft/feature-management": "2.3.2",
         "@nestjs/common": "12.6.3",
         "@nestjs/core": "12.6.3",
         "@vercel/edge-config": "1.5.1",
