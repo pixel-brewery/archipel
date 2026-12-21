@@ -1,3 +1,7 @@
+## 0.1.72 (2026-12-21)
+
+This was a version bump only for platform-telemetry to align it with other projects, there were no code changes.
+
 ## 0.1.71 (2026-12-16)
 
 This was a version bump only for platform-telemetry to align it with other projects, there were no code changes.
