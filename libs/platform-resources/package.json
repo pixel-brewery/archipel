@@ -65,7 +65,7 @@
         "LICENSE"
     ],
     "dependencies": {
-        "glob": "15.0.0",
+        "glob": "15.0.8",
         "mime-types": "3.0.2",
         "tslib": "2.9.1"
     },
