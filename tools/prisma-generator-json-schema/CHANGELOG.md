@@ -1,3 +1,7 @@
+## 0.1.73 (2026-12-21)
+
+This was a version bump only for prisma-generator-json-schema to align it with other projects, there were no code changes.
+
 ## 0.1.72 (2026-12-21)
 
 This was a version bump only for prisma-generator-json-schema to align it with other projects, there were no code changes.
