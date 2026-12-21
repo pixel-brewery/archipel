@@ -8092,7 +8092,7 @@ __metadata:
     nodemailer: "npm:10.6.3"
     postmark: "npm:5.1.1"
     reflect-metadata: "npm:0.2.2"
-    resend: "npm:6.43.2"
+    resend: "npm:6.49.0"
     rxjs: "npm:7.8.2"
     tslib: "npm:2.9.1"
     vitest: "npm:5.1.2"
@@ -20147,9 +20147,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"resend@npm:6.43.2":
-  version: 6.43.2
-  resolution: "resend@npm:6.43.2"
+"resend@npm:6.49.0":
+  version: 6.49.0
+  resolution: "resend@npm:6.49.0"
   dependencies:
     postal-mime: "npm:2.7.6"
     standardwebhooks: "npm:1.1.1"
@@ -20158,7 +20158,7 @@ __metadata:
   peerDependenciesMeta:
     "@react-email/render":
       optional: true
-  checksum: 10c0/090049ab02103bbc288d13f05efc874d39b383c66cd213d20dca618b9114fd3b48ba5742a430936ed47b1e525f579977e215bf3edb3dece84ff75ae1009a2292
+  checksum: 10c0/7abb37a52571bdb644dea19990af1d88f73cc5f5747210e5485a99a9f0f4c35b0c01aecc2cc451c0e5903b0c24aad9acd0a1b32c7376254e80ba46076c578f7f
   languageName: node
   linkType: hard
 
