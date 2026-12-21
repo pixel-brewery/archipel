@@ -67,8 +67,8 @@
     },
     "devDependencies": {
         "@ai-sdk/provider": "4.0.40",
-        "@nestjs/common": "12.6.3",
-        "@nestjs/testing": "12.6.3",
+        "@nestjs/common": "12.7.3",
+        "@nestjs/testing": "12.7.3",
         "@pixel-brewery/archipel-platform-configuration": "^0.1.72",
         "@pixel-brewery/archipel-platform-mcp": "^0.1.72",
         "vitest": "5.1.2",

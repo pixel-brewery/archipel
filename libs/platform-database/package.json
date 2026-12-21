@@ -81,8 +81,8 @@
         }
     },
     "devDependencies": {
-        "@nestjs/common": "12.6.3",
-        "@nestjs/core": "12.6.3",
+        "@nestjs/common": "12.7.3",
+        "@nestjs/core": "12.7.3",
         "@nestjs/terminus": "12.2.1",
         "@prisma/client": "7.10.1",
         "@types/pg": "^8.23.1",
