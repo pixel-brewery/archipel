@@ -92,7 +92,7 @@
         }
     },
     "devDependencies": {
-        "@nestjs/common": "12.6.3",
+        "@nestjs/common": "12.7.3",
         "@pixel-brewery/archipel-platform-configuration": "0.1.72",
         "docxtemplater": "3.71.1",
         "pdf-lib": "1.17.1",

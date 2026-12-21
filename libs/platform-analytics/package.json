@@ -103,8 +103,8 @@
         }
     },
     "devDependencies": {
-        "@nestjs/common": "12.6.3",
-        "@nestjs/core": "12.6.3",
+        "@nestjs/common": "12.7.3",
+        "@nestjs/core": "12.7.3",
         "@sentry/node": "11.23.0",
         "applicationinsights": "3.17.1",
         "dd-trace": "6.27.0",
