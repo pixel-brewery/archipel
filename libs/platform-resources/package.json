@@ -79,7 +79,7 @@
         }
     },
     "devDependencies": {
-        "@nestjs/common": "12.7.3",
+        "@nestjs/common": "12.7.6",
         "@pixel-brewery/archipel-platform-caching": "0.1.76",
         "@types/mime-types": "3.0.1",
         "reflect-metadata": "0.2.2",
