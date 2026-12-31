@@ -1,3 +1,7 @@
+## 0.1.76 (2026-12-31)
+
+This was a version bump only for platform-openapi to align it with other projects, there were no code changes.
+
 ## 0.1.75 (2026-12-30)
 
 This was a version bump only for platform-openapi to align it with other projects, there were no code changes.
